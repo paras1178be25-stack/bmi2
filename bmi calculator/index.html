@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>BMI Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>BMI Calculator</h1>
+
+  <!-- Tabs -->
+  <div class="tabs">
+    <button class="active" onclick="switchUnit('metric')">Metric</button>
+    <button onclick="switchUnit('imperial')">Imperial</button>
+  </div>
+
+  <!-- Inputs -->
+  <div class="form">
+    <div class="row">
+      <label>Age</label>
+      <input type="number" id="age" placeholder="Age">
+    </div>
+
+    <div class="row">
+      <label>Gender</label>
+      <select id="gender">
+        <option value="">Select</option>
+        <option>Male</option>
+        <option>Female</option>
+      </select>
+    </div>
+
+    <div id="metricInputs">
+      <div class="row">
+        <label>Height (cm)</label>
+        <input type="number" id="heightCm">
+      </div>
+
+      <div class="row">
+        <label>Weight (kg)</label>
+        <input type="number" id="weightKg">
+      </div>
+    </div>
+
+    <div id="imperialInputs" style="display:none;">
+      <div class="row">
+        <label>Height (inch)</label>
+        <input type="number" id="heightIn">
+      </div>
+
+      <div class="row">
+        <label>Weight (lbs)</label>
+        <input type="number" id="weightLb">
+      </div>
+    </div>
+
+    <button onclick="calculateBMI()">Calculate</button>
+  </div>
+
+  <!-- Result -->
+  <div id="resultBox">
+    <p id="bmiValue"></p>
+    <p id="bmiCategory"></p>
+  </div>
+  <div class="bmi-scale">
+  <div class="bar">
+    <div class="indicator" id="indicator"></div>
+  </div>
+  <div class="labels">
+    <span>Under</span>
+    <span>Normal</span>
+    <span>Over</span>
+    <span>Obese</span>
+  </div>
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

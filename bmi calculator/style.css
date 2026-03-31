@@ -1,0 +1,147 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.container {
+  backdrop-filter: blur(15px);
+  background: rgba(255,255,255,0.1);
+  border-radius: 20px;
+  padding: 25px;
+  width: 330px;
+  color: white;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+/* Tabs */
+.tabs {
+  display: flex;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.tabs button {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  cursor: pointer;
+  background: rgba(255,255,255,0.2);
+  color: white;
+  transition: 0.3s;
+}
+
+.tabs button.active {
+  background: #00c6ff;
+}
+
+/* Inputs */
+.row {
+  margin-bottom: 12px;
+}
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+}
+
+/* Button */
+button {
+  width: 100%;
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* Result */
+#resultBox {
+  text-align: center;
+  margin-top: 20px;
+}
+
+#bmiValue {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+#bmiCategory {
+  margin-top: 5px;
+  font-size: 18px;
+}
+
+/* BMI Bar */
+.bar {
+  position: relative;
+  height: 12px;
+  border-radius: 10px;
+  margin-top: 15px;
+  background: linear-gradient(
+    to right,
+    #3498db 0%,
+    #3498db 25%,
+    #2ecc71 25%,
+    #2ecc71 50%,
+    #f1c40f 50%,
+    #f1c40f 75%,
+    #e74c3c 75%,
+    #e74c3c 100%
+  );
+}
+
+.indicator {
+  position: absolute;
+  top: -8px;
+  width: 4px;
+  height: 25px;
+  background: white;
+  transition: 0.4s;
+}
+
+/* Tooltip */
+.tooltip {
+  position: absolute;
+  top: -35px;
+  left: 0;
+  transform: translateX(-50%);
+  background: black;
+  padding: 4px 8px;
+  border-radius: 5px;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+/* Labels */
+.labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  margin-top: 5px;
+}
